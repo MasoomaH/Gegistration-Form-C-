@@ -1,0 +1,22 @@
+[
+  {
+    "FirstName": "sava",
+    "LastName": "jan",
+    "SIN": "222222222",
+    "Email": "@gmail.com",
+    "HighSchoolGrade": "80",
+    "AdmissionGrade": "80",
+    "SelectedProgram": "Saskatchewan",
+    "SelectedLocation": "Physics"
+  },
+  {
+    "FirstName": "",
+    "LastName": "",
+    "SIN": "",
+    "Email": "",
+    "HighSchoolGrade": "",
+    "AdmissionGrade": "",
+    "SelectedProgram": "",
+    "SelectedLocation": ""
+  }
+]
